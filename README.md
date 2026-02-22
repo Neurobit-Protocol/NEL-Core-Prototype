@@ -27,7 +27,7 @@ NeuroBit’s security is anchored by **Useful Work Verification**. Miners act as
 
 ### Phase 1: Genesis & Security (Q1 2026 - CURRENT)
 - [x] **Smart Contract Deployment:** $NBIT token deployed on BSC/Ethereum.
-- [x] **Security Audits:** Successfully completed by **Coinsult** and **SpyWolf**.
+- [ ] **Security Audits:** Currently undergoing rigorous review by Coinsult and SpyWolf (Expected completion: Q1).
 - [x] **Community Launch:** Official channels established on X and Telegram.
 - [ ] **Technical Whitepaper v2.0:** Detailed mathematical specifications for NEL (Neural Execution Layer) and PoI (Proof of Intelligence).
 - [ ] **MVP Dashboard:** Initial interface for Seed Sale participants and private alpha for Cortex Node simulation.
@@ -55,12 +55,14 @@ NeuroBit’s security is anchored by **Useful Work Verification**. Miners act as
 
 ---
 
-## Audits & Security
-NeuroBit maintains a "Security First" culture. Our contracts and logic undergo rigorous third-party testing:
-* **Contract Audit:** ✅ Verified by **Coinsult**.
-* **Anti-Rug System:** ✅ Certified by **SpyWolf**.
-* **Mainnet Infrastructure:** 🕒 Scheduled with **CertiK** (Q2 2026).
+## 🔒 Audits & Security
+NeuroBit maintains a "Security First" culture. Our infrastructure is currently undergoing a multi-stage validation process:
 
+* **Smart Contract Audit:** **In Progress** - Currently under review by **Coinsult**.
+* **Anti-Rug System:**  **In Progress** - Currently under review by **SpyWolf**.
+* **Mainnet Infrastructure:**  **Scheduled** - Technical audit with **CertiK** (Q2 2026).
+
+*Transparency Note: Audit reports will be published and linked here immediately upon final certification.*
 ---
 
 ## Developers & Contributors
